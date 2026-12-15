@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 2967 >> stream
+BT
+/F2 20 Tf
+1 0 0 1 54 745 Tm
+(MD MANSOOR ALAM) Tj
+/F1 11 Tf
+1 0 0 1 54 726 Tm
+(Full Stack Developer | AI Engineer | Generative AI Developer) Tj
+/F1 9.5 Tf
+1 0 0 1 54 710 Tm
+(India  |  Application Developer at Indixpert Technology Pvt. Ltd.) Tj
+/F2 11 Tf
+1 0 0 1 54 682 Tm
+(SUMMARY) Tj
+/F1 9.5 Tf
+1 0 0 1 54 666 Tm
+(Software developer working on full-stack applications, AI-powered products, generative image) Tj
+/F1 9.5 Tf
+1 0 0 1 54 653 Tm
+(and video systems, backend architecture, and cloud infrastructure. Focused on building scalable) Tj
+/F1 9.5 Tf
+1 0 0 1 54 640 Tm
+(applications, integrating AI models, designing efficient backends, and turning complex ideas into products.) Tj
+/F2 11 Tf
+1 0 0 1 54 612 Tm
+(EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 54 596 Tm
+(Application Developer  -  Indixpert Technology Pvt. Ltd.  \(2025 - Present\)) Tj
+/F1 9.5 Tf
+1 0 0 1 54 580 Tm
+(- Full-stack application development and backend API architecture) Tj
+/F1 9.5 Tf
+1 0 0 1 54 567 Tm
+(- AI integration, model research, and AI image & video generation workflows) Tj
+/F1 9.5 Tf
+1 0 0 1 54 554 Tm
+(- GPU worker architecture, GCP cloud infrastructure, and containerized deployment) Tj
+/F1 9.5 Tf
+1 0 0 1 54 541 Tm
+(- Technical mentoring and debugging across application and infrastructure layers) Tj
+/F2 11 Tf
+1 0 0 1 54 513 Tm
+(FEATURED PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 54 497 Tm
+(Curatto AI  -  AI Image & Video Generation Platform) Tj
+/F1 9.5 Tf
+1 0 0 1 54 483 Tm
+(FastAPI backend, React frontend, Vertex AI, Gemini image generation, Cloud Run GPU workers, Pub/Sub.) Tj
+/F2 10 Tf
+1 0 0 1 54 463 Tm
+(AI Video Generation Pipeline) Tj
+/F1 9.5 Tf
+1 0 0 1 54 449 Tm
+(Python, FastAPI, InfiniteTalk, Wan Video Models, cloud infrastructure, and media processing.) Tj
+/F2 10 Tf
+1 0 0 1 54 429 Tm
+(AI Product Studio / Code Generation Research) Tj
+/F1 9.5 Tf
+1 0 0 1 54 415 Tm
+(Research and development of AI-powered code generation workflows using Gemini and Python.) Tj
+/F2 10 Tf
+1 0 0 1 54 395 Tm
+(Restaurant Web Application) Tj
+/F1 9.5 Tf
+1 0 0 1 54 381 Tm
+(Full-stack restaurant demonstration application built with React, Node.js, Express, and MongoDB.) Tj
+/F2 11 Tf
+1 0 0 1 54 353 Tm
+(TECHNICAL STACK) Tj
+/F1 9 Tf
+1 0 0 1 54 337 Tm
+(Frontend: HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap, Redux Toolkit, Vite) Tj
+/F1 9 Tf
+1 0 0 1 54 323 Tm
+(Backend: Python, FastAPI, Node.js, Express.js, REST APIs, Auth, Backend Architecture) Tj
+/F1 9 Tf
+1 0 0 1 54 309 Tm
+(Database: PostgreSQL, MongoDB, Microsoft SQL Server, Firebase / Firestore, Query Optimization) Tj
+/F1 9 Tf
+1 0 0 1 54 295 Tm
+(AI & GenAI: Gemini API, Vertex AI, SDXL, InfiniteTalk, Wan Video Models, Agentic AI Workflows) Tj
+/F1 9 Tf
+1 0 0 1 54 281 Tm
+(Cloud & DevOps: GCP, Cloud Run, Pub/Sub, Cloud Build, Docker, CI/CD, VMs, Cloud Storage, GPU Workers, AWS) Tj
+/F1 9 Tf
+1 0 0 1 54 267 Tm
+(Architecture: Microservices Concepts, Distributed Job Processing, Async Processing, Message Queues) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003269 00000 n 
+0000003339 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+3414
+%%EOF
